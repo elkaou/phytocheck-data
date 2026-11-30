@@ -1,5 +1,19 @@
 [
   {
+    "amm": "2200078",
+    "productName": "LUMISENA",
+    "cultures": "Pois protéagineux, féverole, pois potagers, pois potagers porte-graine",
+    "purpose": "Champignons (pythiacées)",
+    "activeSubstances": "Oxathiapiproline",
+    "issuedAt": "2027-02-01",
+    "expiresAt": "2027-06-01",
+    "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/157200",
+    "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
+    "sourceRetrievedAt": "2026-11-30T16:53:40Z",
+    "sourceStatus": "current",
+    "id": "article53-24389fb5d1b5fc83db29"
+  },
+  {
     "amm": "2249996",
     "productName": "CHRYSOTECH",
     "cultures": "Tomate - aubergine (sous abris)",
@@ -444,7 +458,7 @@
     "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/155291",
     "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
     "sourceRetrievedAt": "2026-10-02T11:49:03Z",
-    "sourceStatus": "current",
+    "sourceStatus": "historical",
     "id": "article53-835ca2f9d5439dc49c37"
   },
   {
@@ -458,7 +472,7 @@
     "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/155294",
     "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
     "sourceRetrievedAt": "2026-10-02T11:49:03Z",
-    "sourceStatus": "current",
+    "sourceStatus": "historical",
     "id": "article53-230a4c18fb6bf6fd5de7"
   },
   {
@@ -472,7 +486,7 @@
     "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/155297",
     "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
     "sourceRetrievedAt": "2026-10-02T11:49:03Z",
-    "sourceStatus": "current",
+    "sourceStatus": "historical",
     "id": "article53-0ef92e3112f93fe611fe"
   },
   {
@@ -486,7 +500,7 @@
     "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/155300",
     "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
     "sourceRetrievedAt": "2026-10-02T11:49:03Z",
-    "sourceStatus": "current",
+    "sourceStatus": "historical",
     "id": "article53-ccd7ce3576ac22381f79"
   },
   {
