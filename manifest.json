@@ -1,13 +1,94 @@
 {
   "version": "1.0",
-  "updated_at": "26/11/2026",
-  "products_count": 17257,
-  "risks_count": 2552,
-  "usages_count": 81837,
+  "updated_at": "09/12/2026",
+  "products_count": 17277,
+  "risks_count": 2560,
+  "usages_count": 81925,
+  "usage_regulatory_dates": {
+    "source_url": "https://www.data.gouv.fr/api/1/datasets/r/cb51408e-2b97-43a4-94e2-c0de5c3bf5b2",
+    "source_file": "produits_usages_utf8.csv",
+    "note": "Données E-Phy - Anses ; dates par ligne, date_decision non assimilée au retrait sans source explicite. Seules les décisions ANSES font foi."
+  },
+  "schema_version": 2,
+  "dataset_revision": "81a9f84c046f4fd6aa1dad0cb3df83eb776ca0c5eca03a0954a43ce62ad2368a",
+  "content_hashes": {
+    "products.json": "md5:c9d70157b8451da8b27258df6791c1c2",
+    "risk-phrases.json": "md5:ba925aabd89589ba6dda00b04cc16065",
+    "usages.json": "md5:f569a2bb32abb28cef3e807537b02875"
+  },
   "emergency_authorizations": {
     "updated_at": "2026-11-30T16:53:40Z",
     "count": 72,
     "active_source_count": 33,
     "source_url": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours"
-  }
+  },
+  "usage_supplements": [
+    {
+      "amm": "2080145",
+      "match": {
+        "usage": "Blé*Désherbage",
+        "dar": "",
+        "date_decision": "2025-12-10",
+        "etat": "Retrait",
+        "condition": ""
+      },
+      "fields": {
+        "usage_id": "15105912",
+        "date_retrait_usage": "2025-12-10",
+        "dar_bbch": "13"
+      },
+      "source_url": "https://ephy.anses.fr/ppp/fosburi",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "amm": "2080145",
+      "match": {
+        "usage": "Orge*Désherbage",
+        "dar": "",
+        "date_decision": "2025-12-10",
+        "etat": "Retrait",
+        "condition": ""
+      },
+      "fields": {
+        "usage_id": "15105913",
+        "date_retrait_usage": "2025-12-10",
+        "dar_bbch": "13"
+      },
+      "source_url": "https://ephy.anses.fr/ppp/fosburi",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "amm": "2160016",
+      "match": {
+        "usage": "Vigne*Trt Part.Aer.*Mildiou(s)",
+        "dar": "",
+        "date_decision": "2025-10-31",
+        "etat": "Retrait",
+        "condition": ""
+      },
+      "fields": {
+        "usage_id": "12703203",
+        "date_retrait_usage": "2025-10-31",
+        "dar_bbch": "69"
+      },
+      "source_url": "https://ephy.anses.fr/ppp/fosfocymstar",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "amm": "2160016",
+      "match": {
+        "usage": "Vigne*Trt Part.Aer.*Mildiou(s)",
+        "dar": "28",
+        "date_decision": "2025-10-31",
+        "etat": "Retrait",
+        "condition": ""
+      },
+      "fields": {
+        "usage_id": "12703203",
+        "date_retrait_usage": "2025-10-31"
+      },
+      "source_url": "https://ephy.anses.fr/ppp/fosfocymstar",
+      "verified_at": "2026-12-02"
+    }
+  ]
 }
