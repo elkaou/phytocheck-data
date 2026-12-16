@@ -1,5 +1,19 @@
 [
   {
+    "amm": "2219999",
+    "productName": "LUMIPOSA",
+    "cultures": "Maïs grain et fourrage, Maïs doux porte-graines",
+    "purpose": "Mouches (Geomyza tripunctata)",
+    "activeSubstances": "Cyantraniliprole",
+    "issuedAt": "2027-03-01",
+    "expiresAt": "2027-06-29",
+    "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/157402",
+    "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
+    "sourceRetrievedAt": "2026-12-16T15:57:19Z",
+    "sourceStatus": "current",
+    "id": "article53-efdb1ed0aaf84f7b393a"
+  },
+  {
     "amm": "2200078",
     "productName": "LUMISENA",
     "cultures": "Pois protéagineux, féverole, pois potagers, pois potagers porte-graine",
@@ -12,6 +26,34 @@
     "sourceRetrievedAt": "2026-11-30T16:53:40Z",
     "sourceStatus": "current",
     "id": "article53-24389fb5d1b5fc83db29"
+  },
+  {
+    "amm": "2170437",
+    "productName": "NATURALIS",
+    "cultures": "Café, cacao, avocatier",
+    "purpose": "Scolytes",
+    "activeSubstances": "Beauveria bassiana souche ATCC 74040",
+    "issuedAt": "2026-12-10",
+    "expiresAt": "2027-04-09",
+    "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/157408",
+    "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
+    "sourceRetrievedAt": "2026-12-16T15:57:19Z",
+    "sourceStatus": "current",
+    "id": "article53-cb770bcab54a9c1a718c"
+  },
+  {
+    "amm": "2090127",
+    "productName": "ESSEN'CIEL",
+    "cultures": "Gombo",
+    "purpose": "Cicadelles",
+    "activeSubstances": "Huile essentielle d'orange",
+    "issuedAt": "2026-12-05",
+    "expiresAt": "2027-04-04",
+    "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/157405",
+    "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
+    "sourceRetrievedAt": "2026-12-16T15:57:19Z",
+    "sourceStatus": "current",
+    "id": "article53-bc4da381813be94fc723"
   },
   {
     "amm": "2249996",
@@ -388,7 +430,7 @@
     "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/155615",
     "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
     "sourceRetrievedAt": "2026-10-02T11:49:03Z",
-    "sourceStatus": "current",
+    "sourceStatus": "historical",
     "id": "article53-f35ca28179d12bb346e5"
   },
   {
@@ -402,7 +444,7 @@
     "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/155618",
     "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
     "sourceRetrievedAt": "2026-10-02T11:49:03Z",
-    "sourceStatus": "current",
+    "sourceStatus": "historical",
     "id": "article53-73635aea0924315fbcae"
   },
   {
@@ -416,7 +458,7 @@
     "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/155612",
     "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
     "sourceRetrievedAt": "2026-10-02T11:49:03Z",
-    "sourceStatus": "current",
+    "sourceStatus": "historical",
     "id": "article53-87e2158908cbd9561eee"
   },
   {
@@ -430,7 +472,7 @@
     "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/155609",
     "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
     "sourceRetrievedAt": "2026-10-02T11:49:03Z",
-    "sourceStatus": "current",
+    "sourceStatus": "historical",
     "id": "article53-3306d3693d6724ca87cd"
   },
   {
@@ -444,7 +486,7 @@
     "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/155606",
     "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
     "sourceRetrievedAt": "2026-10-02T11:49:03Z",
-    "sourceStatus": "current",
+    "sourceStatus": "historical",
     "id": "article53-fa662d01112c31172f26"
   },
   {
