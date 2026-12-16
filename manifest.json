@@ -1,25 +1,25 @@
 {
   "version": "1.0",
-  "updated_at": "09/12/2026",
-  "products_count": 17277,
-  "risks_count": 2560,
-  "usages_count": 81925,
+  "updated_at": "15/12/2026",
+  "products_count": 17281,
+  "risks_count": 2563,
+  "usages_count": 81937,
   "usage_regulatory_dates": {
     "source_url": "https://www.data.gouv.fr/api/1/datasets/r/cb51408e-2b97-43a4-94e2-c0de5c3bf5b2",
     "source_file": "produits_usages_utf8.csv",
     "note": "Données E-Phy - Anses ; dates par ligne, date_decision non assimilée au retrait sans source explicite. Seules les décisions ANSES font foi."
   },
   "schema_version": 2,
-  "dataset_revision": "81a9f84c046f4fd6aa1dad0cb3df83eb776ca0c5eca03a0954a43ce62ad2368a",
+  "dataset_revision": "c430aef649b86a85cd292133761a4f52a117f12143555051c1fc676ba8c3cab5",
   "content_hashes": {
-    "products.json": "md5:c9d70157b8451da8b27258df6791c1c2",
-    "risk-phrases.json": "md5:ba925aabd89589ba6dda00b04cc16065",
-    "usages.json": "md5:f569a2bb32abb28cef3e807537b02875"
+    "products.json": "md5:8b82539b7305f18d17d8dcb975c85f51",
+    "risk-phrases.json": "md5:d284d63b6d1a4db877a52efc5c7824ae",
+    "usages.json": "md5:0b30276b6ae248b8547843255523b5db"
   },
   "emergency_authorizations": {
-    "updated_at": "2026-12-16T15:57:19Z",
-    "count": 75,
-    "active_source_count": 31,
+    "updated_at": "2026-11-30T16:53:40Z",
+    "count": 72,
+    "active_source_count": 33,
     "source_url": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours"
   },
   "usage_supplements": [
