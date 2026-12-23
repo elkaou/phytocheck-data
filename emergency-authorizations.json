@@ -28,6 +28,20 @@
     "id": "article53-24389fb5d1b5fc83db29"
   },
   {
+    "amm": "2100038",
+    "productName": "SOKALCIARBO WP",
+    "cultures": "Cultures tropicales, concombre, tomate, melon",
+    "purpose": "Mouches des fruits",
+    "activeSubstances": "Silicate d'aluminium",
+    "issuedAt": "2026-12-22",
+    "expiresAt": "2027-04-21",
+    "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/157504",
+    "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
+    "sourceRetrievedAt": "2026-12-23T12:17:14Z",
+    "sourceStatus": "current",
+    "id": "article53-4ad688f38297d260b637"
+  },
+  {
     "amm": "2170437",
     "productName": "NATURALIS",
     "cultures": "Café, cacao, avocatier",
@@ -416,7 +430,7 @@
     "decisionPdfUrl": "https://agriculture.gouv.fr/telecharger/155624",
     "sourcePageUrl": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours",
     "sourceRetrievedAt": "2026-10-02T11:49:03Z",
-    "sourceStatus": "current",
+    "sourceStatus": "historical",
     "id": "article53-4805fd376fc997129304"
   },
   {
