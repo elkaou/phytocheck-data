@@ -268,7 +268,13 @@ def update_data(
 
     current_info = manifest.get("emergency_authorizations")
     current_updated_at = current_info.get("updated_at") if isinstance(current_info, dict) else None
-    if changed or not current_updated_at:
+    # Une publication E-Phy a pu remettre un ancien bloc : sans correction,
+    # l'app ne télécharge pas les décisions publiées depuis.
+    latest_retrieval = max((str(record.get("sourceRetrievedAt") or "") for record in merged), default="")
+    is_stale = bool(current_updated_at) and (
+        current_info.get("count") != len(merged) or str(current_updated_at) < latest_retrieval
+    )
+    if changed or not current_updated_at or is_stale:
         manifest["emergency_authorizations"] = {
             "updated_at": retrieved_at,
             "count": len(merged),

@@ -17,9 +17,9 @@
     "usages.json": "md5:efc63a26150f100552b1d74d52280993"
   },
   "emergency_authorizations": {
-    "updated_at": "2026-11-30T16:53:40Z",
-    "count": 72,
-    "active_source_count": 33,
+    "updated_at": "2026-12-23T12:17:14Z",
+    "count": 76,
+    "active_source_count": 31,
     "source_url": "https://agriculture.gouv.fr/produits-phytopharmaceutiques-autorisations-de-mise-sur-le-marche-dune-duree-maximale-de-120-jours"
   },
   "usage_supplements": [

@@ -81,6 +81,26 @@ class Article53CollectorTests(unittest.TestCase):
             self.assertEqual(len(saved), 2)
             self.assertTrue(all(record["sourceStatus"] == "historical" for record in saved))
 
+    def test_repairs_a_manifest_overwritten_with_older_metadata(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            directory = Path(temporary_directory)
+            output = directory / "emergency-authorizations.json"
+            manifest = directory / "manifest.json"
+            collector.update_data(output, manifest, SOURCE_URL, HTML, "2026-12-23T12:00:00Z")
+
+            for stale_count in (1, 2):
+                saved = json.loads(manifest.read_text(encoding="utf-8"))
+                saved["emergency_authorizations"].update(updated_at="2026-11-30T16:53:40Z", count=stale_count)
+                manifest.write_text(json.dumps(saved), encoding="utf-8")
+
+                changed, _, _ = collector.update_data(output, manifest, SOURCE_URL, HTML, "2026-12-29T05:17:00Z")
+                self.assertTrue(changed)
+                info = json.loads(manifest.read_text(encoding="utf-8"))["emergency_authorizations"]
+                self.assertEqual((info["updated_at"], info["count"]), ("2026-12-29T05:17:00Z", 2))
+
+            changed, _, _ = collector.update_data(output, manifest, SOURCE_URL, HTML, "2026-12-30T05:17:00Z")
+            self.assertFalse(changed)
+
 
 if __name__ == "__main__":
     unittest.main()
