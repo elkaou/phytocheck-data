@@ -1,20 +1,20 @@
 {
   "version": "1.0",
-  "updated_at": "23/12/2026",
-  "products_count": 17286,
-  "risks_count": 2568,
-  "usages_count": 81954,
+  "updated_at": "30/12/2026",
+  "products_count": 17289,
+  "risks_count": 2571,
+  "usages_count": 82014,
   "usage_regulatory_dates": {
     "source_url": "https://www.data.gouv.fr/api/1/datasets/r/cb51408e-2b97-43a4-94e2-c0de5c3bf5b2",
     "source_file": "produits_usages_utf8.csv",
     "note": "Données E-Phy - Anses ; dates par ligne, date_decision non assimilée au retrait sans source explicite. Seules les décisions ANSES font foi."
   },
   "schema_version": 2,
-  "dataset_revision": "e2bf07c0e4ad619947edbf9872f0b515bcac44ba6fbed3fa0403cf0356a7115e",
+  "dataset_revision": "a5bfc1c1f36fd2a329fdff0d1a60c2ee3116e4bad698568d8870c9a9c04ad1a9",
   "content_hashes": {
-    "products.json": "md5:87cbcd60125ee1a884d59f173d088b42",
-    "risk-phrases.json": "md5:1665e972ad029b3375be4bf15c82ac4f",
-    "usages.json": "md5:efc63a26150f100552b1d74d52280993"
+    "products.json": "md5:be462f057d01020aafd1152f6f80e3f8",
+    "risk-phrases.json": "md5:9920f5c7c0b9dadcb48e0639d115e85c",
+    "usages.json": "md5:b1d75203a1662f793e6dda305b31b6d9"
   },
   "emergency_authorizations": {
     "updated_at": "2026-12-23T12:17:14Z",
